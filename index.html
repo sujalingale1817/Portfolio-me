@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>SUJAL PORTFOLIO</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <!--Header start-->
+    <header>
+        <!--Nav section-->
+        <div class="logo">SUJAL</div>
+        <nav>
+            <ul>
+                <li>
+                    <button id="home">Home</button>
+                </li>
+                <li>
+                    <button id="about">About</button>
+                </li>
+                <li>
+                    <button id="project">Project</button>
+                </li>
+                <li>
+                    <button>Contact</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <!--Header end-->
+    <main>
+        <!--Home section-->
+        <section class="home" id="home">
+            <div class="home-content">
+                <h1>Welcome to my portfolio</h1>
+                <h1>My name is <h1 style="color: rgb(118, 241, 42);">Sujal Manohar Ingale</h1></h1>
+                <h1 style="color: rgb(220, 93, 65);">I'm Passionate FULLSTACK Developer</h1><br>
+                <button onclick="resume">
+                    <a href="https://drive.google.com/file/d/1VxisGZbbQNLYlWh9kHNx2u5HmJ6iuuKE/view?usp=sharing"
+                        id="resume">RESUME</a>
+                </button>
+            </div>
+        </section>
+        <!--Home section end-->
+        <!--about section start-->
+        <section class="about" id="about">
+            <div class="about-title">
+                <h1>About me</h1>
+                <div class="about-content">
+                    <div class="content-left">
+                        <p>
+                        <h1 id="heading" style=" color: rgb(249, 249, 69);">Full-Stack Developer </h1> <br>
+
+                        I am Sujal Ingale, a passionate Full-Stack Developer. <br>
+                        I build both frontend and backend parts of web applications. <br>
+
+                        I work with React.js, JavaScript, and Tailwind CSS for creating responsive UIs. <br>
+
+                        I use Java, REST APIs, and Databases for backend development. <br>
+
+                        I focus on creating clean, scalable, and user-friendly applications. <br>
+
+                        I enjoy transforming ideas into fully functional web products. <br>
+
+                        I continuously explore new technologies to improve my development skills. <br>
+
+                        My goal is to become a strong full-stack engineer capable of building real-world, impactful
+                        solutions. <br></p>
+                    </div>
+                    <div class="content-right">
+                        <img src="./Images/sujaalll.png" style="height: 50; width: 40%; justify-content: center;">
+                    </div>
+                </div>
+        </section>
+        <!--about section end-->
+        <!--project section start-->
+        <section class="project" id="project">
+            <div class="project-title">
+                <h1>Projects</h1>
+            </div>
+            <div class="project-cards">
+                <div class="card"><a href="./Pages/Html/Exercise/Car-Page.html"><img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVFV_ihxipeZmqzxF_VUu2zkJUrxL7vgGidg&s"
+                            style="width:100%; height: 300px;"></a></div>
+                <div class="card"><a href="./Pages/Css/calculator.html">
+                        <img src="https://www.gilsys.com/_astro/html-css-logo.C2cnsBrF.png"
+                            style="width:100%; height: 300px;"></a>
+                </div>
+                <div class="card"><a href="./Pages/Javascrpt/calculator.html"><img
+                            src="https://repository-images.githubusercontent.com/657736250/efe020c3-cfc2-41f9-be41-ad581ffc9969"
+                            style="width: 100%; height: 300px;"></a></div>
+
+            </div>
+        </section>
+        <!--project section end-->
+        <!--contact  section start-->
+        <section class="contact">
+            <div class="contact-title">
+                <h1>Contact me</h1>
+            </div>
+            <box>
+                <div class="contact-form">
+                    <div class="left-sect">
+                       <h1><a href="https://www.linkedin.com/in/sujal-ingale-ab7649263?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Linkedin</a></h1>
+                        <br>
+                        <h1><a href="https://github.com/sujalingale1817">Github</a></h1>
+                        <br>
+                       <h2>Email-Sujalingale1817@gmail.com</h2>
+                       <h2>Phone no-9922066254</h2>
+                       <h2>Location-Nagpur</h2>
+                    </div>
+                    <form>
+                        <div class="right-sect">
+                            <label for="Full name">Full Name:</label> <br>
+                            <input type="text" id="Full name" name="Full name" required>
+                            <br> <br>
+                            <label for="Gender">Gender:</label><br>
+                            <input type="radio" value="Male">Male <br>
+                            <input type="radio" value="Female" id="Female">Female <br>
+                            <input type="radio" value="Other" id="Other">Other
+                            <br> <br>
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                            <br><br>
+                            <button >Submit</button>
+                        </div>
+                    </form>
+            </box>
+            </div>
+        </section>
+        <!--contact section end-->
+    </main>
+</body>
+
+</html>

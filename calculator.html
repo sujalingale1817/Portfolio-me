@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+
+        }
+        .container {
+            width: 50%;
+            height: 80%;
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="display-area">
+            <p id="display"></p>
+        </div>
+    </div>
+    <div class="button-group">
+        <button onclick="one()">1</button>
+        <button onclick="two()">2</button>
+        <button onclick="three()">3</button>
+        <button onclick="four()">4</button>
+    </div>
+</body>
+<script>
+    function one(){
+        document.getElementById("display").innerHTML=1;
+    }
+    function two(){
+    document.getElementById("display").innerHTML+=2;
+    }
+    function three(){
+        document.getElementById("display").innerHTML+=3;
+    }
+    function four(){
+        document.getElementById("display").innerHTML+=4;
+    }
+</script>
+</html>

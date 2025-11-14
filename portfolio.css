@@ -1,0 +1,220 @@
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: auto;
+        }
+        
+        /*header css start*/
+        header {
+            width: 100%;
+            height: 50px;
+            background-color: #3A2E2E;
+            font-size: large;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+
+        }
+        .logo {
+            justify-content: space-around;
+            align-items: center;
+        }
+        ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            font-size: 55px;
+            
+
+        }
+        h1 > span > span {
+            display: block;
+            text-decoration-color: rgb(42, 52, 52);
+            
+
+        }
+    
+        /* header css end*/
+        /*Home css start*/
+        .home {
+            text-decoration: underline;
+            width: 100%;
+            height: 600px;
+            background-color:#37371d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+        
+        .home-content {
+            width: 80%;
+            border: black solid 5px;
+            height: 200px;
+            background-color:#3A2E2E;
+            color: white;
+            justify-content: center;
+            text-align: center;
+           
+        }
+         .a href {
+                text-decoration: none;
+                color: white;
+                font-size: 30px;
+                border: 5px solid white;
+                padding: 10px;
+                border-radius: 10px;
+                background-color: rgb(0, 0, 0);
+            }
+
+        .html ,h1 {
+            padding: 0;
+            margin: 0;
+            text-shadow: 0ch;
+        }
+        
+        .button {
+            size: 40px;
+        }
+        /*home css end*/
+        /*about css start*/
+        .about {
+            width: 100%;
+            height: 700px;
+            background-color: #3A2E2E;
+            justify-content: center;
+            align-items: center;
+        }
+        .about-title {
+            width: 100%;
+            height: 10%;
+            color: white;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+        .about-content {
+            width: 100%;
+            height: 600px;
+            background-color: rgb(84, 74, 74);
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 20px;
+            text-align: justify;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+        }
+        .content-left {
+            width: 40%;
+            height: 61%;
+            background-color: rgb(42, 42, 44);
+            float: left;
+            margin-right: 20px;
+            justify-content: center;
+            color: white;
+        }
+        .button {
+            size: 50%;
+            justify-content: center;
+            align-items: center;
+        }
+        .p {
+            height: 80%;
+            width: 50%;
+            color: white;
+        }
+        .h1 head {
+            justify-content: center;
+            text-size-adjust: calc(20px);
+            color: #76dc10;
+        }
+        .content-right {
+            width: 40%;
+            height: 61%;
+            background-color: rgb(36, 36, 38);
+            float: right;
+            margin-left: 20px;
+        }
+
+        /*about css end*/
+        /*project css start*/
+        .project {
+            width: 100%;
+            height: 700px;
+            background-color: #3A2E2E;
+             display: flex;
+            justify-content: center;
+            flex-direction: column;
+            flex-wrap: wrap;
+            gap: 20px;
+            text-align: center;
+        }
+        .project-title {
+            width: 100%;
+            height: 2%;
+            color: rgb(16, 11, 11);
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .project-cards {
+            width: 100%;
+            height: 80%;
+            background-color: beige;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            flex-wrap: wrap;
+            gap: 20px;
+            text-align: center;
+            align-content: center;
+        }
+        .card {
+            width: 20%;
+            height: 300px;
+            background-color: rgb(244, 151, 151);
+            border-radius: 20px;
+        }
+        /*project css end*/
+        /*contact css start*/
+        .contact {
+            width: 100%;
+            height: 700px;
+            
+        }
+        .contact-title {
+            width: 100%;
+            height: 5%;
+            color: rgb(26, 22, 22);
+            text-align: center;
+        }
+        .contact-form {
+            width: 100%;
+            height: 80%;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center; 
+            background-color: #f6e9e9;
+        }
+        .left-sect {
+            height: 50%;
+            width: 60%;
+            justify-content: flex-start;
+           
+        }
+        .right-sect {
+            width: 50%;
+            height: 60%;
+            justify-content: flex-end;
+           
+
+        }
+        /*contact css end*/
